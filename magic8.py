@@ -5,10 +5,10 @@ play = True
 
 while play:
 
-    #Get question from user
+    # Get question from user
     question = input("What is your question? ")
 
-    #Show user you're thinking
+    # Show user you're thinking
     print("Thinking...")
     time.sleep(3.5)
 
@@ -18,11 +18,13 @@ while play:
     "Totally",	"Aye",	"Literally nae chance",	"Pshhhhhh, aye that'll be right",
     "Guaran-f'ing-teed", "Without a doubt it's gonny happen", "Ask a bit nicer, ya clown", "Not a chance"
 
-
+    #Randomly selecting an answer
     answer = random.sample(answerbank, 1)
 
     # Printing the random answer NICELY
     print(str(answer).replace("[","").replace("]",""))
+
+    # Asking user if they want to play again
     again=str(input("Do you want to play again, type 'yes' or 'no' "))
     if again == "no":
         play = False
